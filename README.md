@@ -1,5 +1,8 @@
 # My contributions — SentinelAI (graduation capstone)
 
+## Demo Viewer Role 
+https://drive.google.com/drive/u/0/folders/1M6VeCfeAYDUSZueLFKqPKb-czkV5zxHN
+
 SentinelAI is a 6-person capstone project building a cross-layer
 security scanner that correlates findings across code, dependency,
 and infrastructure layers into exploit chains. This repo documents
@@ -214,5 +217,3 @@ Sprint-5/
 ```
 
 
-## Demo Viewer Role 
-https://drive.google.com/drive/u/0/folders/1M6VeCfeAYDUSZueLFKqPKb-czkV5zxHN
